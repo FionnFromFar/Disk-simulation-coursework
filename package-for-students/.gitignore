@@ -1,10 +1,9 @@
 # Ignoring the configuration folder (confs)
 confs/
 
-#ignoring the compiled executable files
-*.exe
-*.out
-a.out
+#ignoring the compiled executable files and object files
+*.o
+disk_simulation
 
 #ignoring the Mac OS stuff
 .DS_Store
