@@ -13,7 +13,7 @@
 //adding in the local header file
 #include "disk.h"
 
-//creating the basics of the system object
+//creating the system object
 class System {
 public: //public means all of the info within this can be accessed by other parts of the program
     //adding in the variables
