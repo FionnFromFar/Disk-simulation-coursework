@@ -1,5 +1,5 @@
 #include <fstream>
-//HINT: COMPLETE THE INCLUDE STATEMENT
+#include "system.h" //adding in the system header file
 
 System::System(int N, double displacement,double radius, double boxSize, int seed) {
 
@@ -51,8 +51,12 @@ void System::enforceBoundaries(Disk & disk) {
         if (disk.y < 0) disk.y = 0;
         if (disk.y > boxSize) disk.y = boxSize;
     }
-
-// HINT: PROVIDE A DEFINITION FOR A MEMBER FUNCTION OF THE SYSTEM CLASS CALLED uniform
+//adding in the function to generate a number between min and max
+double System::uniform(double min, double max) {
+    // the 'dist(gen)' function generates a number between 0 and 1 so multiplying 
+    //it by this scales the result to a number between min and max.
+    return min + (max - min) * dist(gen); 
+}
 
 void System::save(const std::string &filename){
     // save state of disks to file
