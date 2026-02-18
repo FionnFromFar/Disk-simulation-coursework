@@ -1,0 +1,10 @@
+# Ignoring the configuration folder (confs)
+confs/
+
+#ignoring the compiled executable files
+*.exe
+*.out
+a.out
+
+#ignoring the Mac OS stuff
+.DS_Store
